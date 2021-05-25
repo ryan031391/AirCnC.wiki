@@ -24,7 +24,7 @@
 | location    | string    | not null, unique      |
 | price       | integer   | not null              |
 | description | text      | not null              |
-| calendar    | date      | not null              |
+| rate        | integer   | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
@@ -37,7 +37,7 @@
 | id           | integer   | not null, primary key |
 | house_id     | integer   | not null, foreign key |
 | date         | datetime  | not null, unique      |
-| user_id      | integer   | not null, foreign key |
+| user_id      | integer   | foreign key           |
 | created_at   | datetime  | not null              |
 | updated_at   | datetime  | not null              |
 
