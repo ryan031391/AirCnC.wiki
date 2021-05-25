@@ -1,7 +1,6 @@
 # Postgres Database Schema
 
-***
-### Users
+### **Users**
 
 | column name     | data type | detail                     |
 |-----------------|-----------|----------------------------|
