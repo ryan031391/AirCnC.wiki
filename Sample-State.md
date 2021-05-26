@@ -1,34 +1,48 @@
 ```
 {
   entities: {
-    chirps: {
+    user: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
+        username: brian,
+        email: brian@gmail.com,
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
+        username: kevin,
+        email: kevin@gmail.com,
       },
       3: {
         id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
+        username: steven,
+        email: steven@gmail.com,
       }
     },
-    users: {
+    houses: {
       11: {
         id: 11,
-        username: "blue_macaw",       
+        location: 123 abc street, San Francisco, C.A, 23456,  
+        price: 250,
+        rate: 4.3,
+        user_id: 1,
       },
       25: {
         id: 25,
-        username: "blue_toucan",
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+        location: 456 def ave, Los Angeles, C.A, 12345,  
+        price: 180,
+        rate: 4.6,
+        user_id: 3,
       }
     },
+    Rental Info: {
+      1: {
+        id: 1,
+        house_id: 2,
+        check_in: Mar 20th, 2021
+        check_out: Mar 21st, 2021
+        user_id: 2
+      }
+   },
   },
   ui: {
     loading: true/false,
@@ -38,6 +52,6 @@
     login: ["Incorrect username/password combination"],
     chirpForm: ["Chirp body cannot be blank"],
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 3 }
 }
 ```
