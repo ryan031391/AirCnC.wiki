@@ -36,7 +36,8 @@
 |--------------|-----------|-----------------------|
 | id           | integer   | not null, primary key |
 | house_id     | integer   | not null, foreign key |
-| date         | datetime  | not null, unique      |
+| check in     | datetime  | not null              |
+| check out    | datetime  | not null              |
 | user_id      | integer   | foreign key           |
 | created_at   | datetime  | not null              |
 | updated_at   | datetime  | not null              |
