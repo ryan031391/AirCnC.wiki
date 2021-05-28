@@ -2,19 +2,19 @@
 * /
   * Home page
 * /login
-SessionForm
+  * SessionForm
 * /signup
-SessionForm
+  * SessionForm
 * /feed
-ChirpIndex
-ChirpIndexItem
+  * ChirpIndex
+    * ChirpIndexItem
 * /users/:userId
-ProfileComponent
-ChirpIndex
-ChirpIndexItem
+  * ProfileComponent
+  * ChirpIndex
+    * ChirpIndexItem
 * /chirps/new
-ChirpForm
+  * ChirpForm
 * /chirps/:chirpId
-ChirpShow
+  * ChirpShow
 * /chirps/:chirpId/edit
-ChirpForm
+  * ChirpForm
