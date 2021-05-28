@@ -5,16 +5,16 @@
   * SessionForm
 * /signup
   * SessionForm
-* /feed
-  * ChirpIndex
-    * ChirpIndexItem
+* /houses
+  * HouseIndex
+    * HouseIndexItem
 * /users/:userId
   * ProfileComponent
-  * ChirpIndex
-    * ChirpIndexItem
-* /chirps/new
-  * ChirpForm
-* /chirps/:chirpId
-  * ChirpShow
-* /chirps/:chirpId/edit
-  * ChirpForm
+  * HouseIndex
+    * HouseIndexItem
+* /rental/new
+  * RentalForm
+* /rental/:rentalID
+  * RentalShow
+* /rental/:rentalID/edit
+  * RentalForm
