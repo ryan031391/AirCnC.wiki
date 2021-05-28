@@ -1,6 +1,6 @@
 # Frontend Routes
 * /
-Home page
+### Home page
 * /login
 SessionForm
 * /signup
