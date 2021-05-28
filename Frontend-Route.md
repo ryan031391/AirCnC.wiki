@@ -10,10 +10,12 @@
     * HouseIndexItem
 * /users/:userId
   * ProfileComponent
-  * HouseIndex
-    * HouseIndexItem
+  * RentalIndex
+    * RentalIndexItem
+  * HouseIndex (optional)
+    * HouseIndexItem (optional)
 * /rental/new
-  * RentalForm
+  * CheckInForm
 * /rental/:rentalID
   * RentalShow
 * /rental/:rentalID/edit
