@@ -1,11 +1,13 @@
 Welcome to the My FSP wiki!
 
-[The MVP List](https://github.com/ryan031391/AirCnC/wiki/MVP-List)
+[AirCnC](https://github.com/ryan031391/AirCnC/wiki)
 
-[Schema](https://github.com/ryan031391/AirCnC/wiki/Schema)
+* [The MVP List](https://github.com/ryan031391/AirCnC/wiki/MVP-List)
 
-[Sample State](https://github.com/ryan031391/AirCnC/wiki/Sample-State)
+* [Schema](https://github.com/ryan031391/AirCnC/wiki/Schema)
 
-[Backend Route](https://github.com/ryan031391/AirCnC/wiki/Backend-Route)
+* [Sample State](https://github.com/ryan031391/AirCnC/wiki/Sample-State)
 
-[Frontend Route](https://github.com/ryan031391/AirCnC/wiki/Frontend-Route)
+* [Backend Route](https://github.com/ryan031391/AirCnC/wiki/Backend-Route)
+
+* [Frontend Route](https://github.com/ryan031391/AirCnC/wiki/Frontend-Route)
