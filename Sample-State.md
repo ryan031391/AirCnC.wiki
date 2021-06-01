@@ -51,7 +51,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    checkInForm: ["Check out date cannot be blank"],
   },
   session: { currentUserId: 3 }
 }
