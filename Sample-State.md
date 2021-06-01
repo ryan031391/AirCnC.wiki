@@ -25,14 +25,14 @@
         location: 123 abc street, San Francisco, C.A, 23456,  
         price: 250,
         rate: 4.3,
-        user_id: 1,
+        owner_id: 1,
       },
       25: {
         id: 25,
         location: 456 def ave, Los Angeles, C.A, 12345,  
         price: 180,
         rate: 4.6,
-        user_id: 3,
+        owner_id: 3,
       }
     },
     Rental Info: {
