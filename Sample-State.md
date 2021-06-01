@@ -35,7 +35,7 @@
         owner_id: 3,
       }
     },
-    Rental Info: {
+    RentalInfo: {
       1: {
         id: 1,
         house_id: 2,
