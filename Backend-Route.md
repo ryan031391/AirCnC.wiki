@@ -21,3 +21,8 @@
 * `POST /api/rental_infos` - create a new rental
 * `PATCH /api/rental_info/:id` - update a rental
 * `DELETE /api/rental_info/:id` - cancel a rental
+
+## `reviews`
+* `POST /api/reviews` - create a new review
+* `PATCH /api/reviews/:id` - update a review
+* `DELETE /api/reviews/:id` - cancel a review
