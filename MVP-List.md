@@ -2,10 +2,9 @@ AirCnC, an AirBnB clone, is a webpage for lodging, primarily homestays for vacat
 
 ### 1. Hosting on Heroku (06/01/2021)
 
-### 2. New account creation, login, and guest/demo login (06/02/2021, 2 days)
+### 2. New account creation, login (06/02/2021, 2 days)
 * Users can sign up, sign in, log out
-* Users can use a demo login to try the site
-* Users can't use certain features without logging in (creating chirps & likes)
+* Users can't use certain features without logging in 
 
 ### 3. Creating the house show page (06/04/2021, 2 days)
 * User can see the house detail and availability
