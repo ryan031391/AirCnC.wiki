@@ -7,16 +7,17 @@ AirCnC, an AirBnB clone, is a webpage for lodging, primarily homestays for vacat
 * Users can't use certain features without logging in 
 
 ### 3. Creating the house show page (06/04/2021, 2 days)
-* User can see the house detail and availability
+* User can see all available houses
+* User can be redirected to the house show page to see the house detail and availability if they click on the house
 * User can check in in the house show page 
 
-### 4. User can search houses (06/06/2021, 2 days)
+### 4. User can search houses/google map (06/06/2021, 2 days)
 * User can search with location and check in the house
 * User can view the available houses through the map
 
-### 5. User can be a host of AirCnC (06/08/2021, 1 day)
-* User that is a host can post their own house on the web
-* Hoster can view the user info of those who are renting his house
+### 5. Every single house will have its own review on AirCnC (06/08/2021, 1 day)
+* User who rent this house can leave a review for it
+* Everyone can see the review on the house show page
 
 ### 6. Users have their own profiles (06/09/2021, 1 days)
 * User can view their history trips and their coming events
