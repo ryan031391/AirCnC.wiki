@@ -37,13 +37,30 @@
 | column name    | data type | detail                |
 |----------------|-----------|-----------------------|
 | `id`           | integer   | not null, primary key |
+| `user_id`      | integer   | not null, foreign key |
 | `house_id`     | integer   | not null, foreign key |
 | `check in`     | datetime  | not null              |
 | `check out`    | datetime  | not null              |
-| `user_id`      | integer   | foreign key           |
 | `created_at`   | datetime  | not null              |
 | `updated_at`   | datetime  | not null              |
 
 * index on `house_id`
 * `house_id`, reference `houses`
 * `user_id`, reference `users`
+
+### **reviews**
+
+| column name       | data type | detail                     |
+|-------------------|-----------|----------------------------|
+| `id`              | integer   | not null, primary key      |
+| `user_id`         | integer   | not null, foreign key      |
+| `house_id`        | integer   | not null, foreign key      |
+| `score`           | integer   | not null                   |
+| `description`     | text      | not null                   |
+| `created_at`      | datetime  | not null                   |
+| `updated_at`      | datetime  | not null                   |
+
+* index on `house_id`
+* `house_id`, reference `houses`
+* `user_id`, reference `users`
+
