@@ -20,30 +20,39 @@
       }
     },
     houses: {
-      11: {
-        id: 11,
+      1: {
+        id: 1,
         location: '123 abc street, San Francisco, CA, 23456',  
         price: 250,
         rate: 4.3,
         owner_id: 1,
       },
-      25: {
-        id: 25,
+      2: {
+        id: 2,
         location: '456 def ave, Los Angeles, CA, 12345',  
         price: 180,
         rate: 4.6,
         owner_id: 3,
       }
     },
-    RentalInfo: {
+    rentalInfo: {
       1: {
         id: 1,
         house_id: 2,
-        check_in: 'Mar 20th, 2021'
-        check_out: 'Mar 21st, 2021'
+        check_in: 'Mar 20th, 2021',
+        check_out: 'Mar 21st, 2021',
         user_id: 2
       }
-   },
+    },
+    reviews: {
+      1: {
+        id:1
+        house_id: 2,
+        user_id: 2,
+        score: 5,
+        description: 'Perfect experience!',
+      }
+    }
   },
   ui: {
     loading: true/false,
