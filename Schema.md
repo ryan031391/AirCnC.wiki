@@ -39,8 +39,8 @@
 | `id`           | integer   | not null, primary key |
 | `user_id`      | integer   | not null, foreign key |
 | `house_id`     | integer   | not null, foreign key |
-| `check in`     | datetime  | not null              |
-| `check out`    | datetime  | not null              |
+| `check_in`     | datetime  | not null              |
+| `check_out`    | datetime  | not null              |
 | `created_at`   | datetime  | not null              |
 | `updated_at`   | datetime  | not null              |
 
