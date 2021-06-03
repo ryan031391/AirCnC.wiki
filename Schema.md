@@ -1,6 +1,6 @@
 # Postgres Database Schema
 
-### **users**
+### `**users**`
 
 | column name       | data type | detail                     |
 |-------------------|-----------|----------------------------|
@@ -16,7 +16,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-### **houses**
+### `**houses**`
 
 | column name   | data type | detail                |
 |---------------|-----------|-----------------------|
@@ -32,7 +32,7 @@
 * `owner_id` references `users`
 * index on `owner_id`
 
-### **rentalInfo**
+### `**rental_info**`
 
 | column name    | data type | detail                |
 |----------------|-----------|-----------------------|
@@ -48,7 +48,7 @@
 * `house_id`, reference `houses`
 * `user_id`, reference `users`
 
-### **reviews**
+### `**reviews**`
 
 | column name       | data type | detail                     |
 |-------------------|-----------|----------------------------|
